@@ -66,3 +66,7 @@ npm run preview
 - `src/hooks` — custom hooks for API loading and persistence
 - `src/services` — API integration with PokéAPI
 - `src/utils` — shared helpers, types, and formatting utilities
+
+## Author
+
+- SHREYA SHUKLA
