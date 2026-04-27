@@ -67,6 +67,11 @@ npm run preview
 - `src/services` — API integration with PokéAPI
 - `src/utils` — shared helpers, types, and formatting utilities
 
+
+## Live Demo
+
+ - https://pokedex-lite.onrender.com
+
 ## Author
 
 - SHREYA SHUKLA
